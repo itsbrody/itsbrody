@@ -2,9 +2,9 @@
 
 [![Keep Android Open](https://img.shields.io/badge/Keep_Android_Open-Join_the_Fight-e84545?style=for-the-badge)](https://keepandroidopen.org)
 
-**Ab September 2026 will Google jede Android-App blockieren, deren Entwickler sich nicht zentral bei Google registriert hat.** Das betrifft nicht nur den Play Store – sondern alle Apps, auch solche von [F-Droid](https://f-droid.org) oder die man als Hobby-Projekt unter Freunden teilt. 66 Organisationen aus 21 Ländern haben sich dagegen ausgesprochen.
+**Ab 2027 will Google jede Android-App blockieren, deren Entwickler sich nicht zentral bei Google registriert hat.** Das betrifft nicht nur den Play Store – sondern alle Apps, auch solche von [F-Droid](https://f-droid.org) oder die man als Hobby-Projekt unter Freunden teilt. Immer mehr Organisationen weltweit sprechen sich dagegen aus.
 
-**Starting September 2026, Google plans to block every Android app whose developer has not centrally registered with Google.** This applies not just to the Play Store – but to all apps, including those from [F-Droid](https://f-droid.org) or shared as hobby projects among friends. 66 organizations from 21 countries have spoken out against it.
+**Starting in 2027, Google plans to block every Android app whose developer has not centrally registered with Google.** This applies not just to the Play Store – but to all apps, including those from [F-Droid](https://f-droid.org) or shared as hobby projects among friends. A growing number of organizations worldwide are speaking out against it.
 
 [Mehr erfahren / Learn more →](https://keepandroidopen.org)
 
